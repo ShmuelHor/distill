@@ -1,0 +1,175 @@
+{
+  "app": {
+    "title": "Distill – Screenshots to Text",
+    "name": "Distill",
+    "tagline": "Screenshots into clean text. Free. Private.",
+    "langBadge": "Hebrew + English"
+  },
+  "lang": {
+    "toggle": "עב",
+    "toggleAria": "עבור לעברית"
+  },
+  "upload": {
+    "title": "Drag screenshots here or click to choose",
+    "hint": "or paste with Ctrl+V",
+    "ariaLabel": "Upload images",
+    "camera": "Take photo",
+    "gallery": "Choose from library",
+    "paste": "Paste image",
+    "pasteText": "Paste text from Shortcut",
+    "shortcutTitle": "Your text is on the clipboard",
+    "shortcutBody": "Tap the button and allow the paste. The text stays on your device.",
+    "lastResult": "Back to the last result",
+    "emptyTitle": "What are we scanning today?",
+    "emptyBody": "Pick one screenshot, or several of the same post, job or chat. We'll turn them into one clean text."
+  },
+  "batch": {
+    "add": "Add images",
+    "remove": "Remove image",
+    "removed": "Image removed",
+    "clear": "Clear all",
+    "duplicate": "Duplicate – no new text",
+    "unrelated": "These look like different items",
+    "gap": "Something is missing between these images",
+    "moveBack": "Move back",
+    "moveForward": "Move forward",
+    "cleared": "Everything was cleared"
+  },
+  "type": {
+    "label": "Content type",
+    "auto": "Auto",
+    "post": "Post",
+    "job": "Job",
+    "chat": "Chat",
+    "detected": "Detected: {{type}}"
+  },
+  "status": {
+    "loadingModelFirst": "Loading language model (first time only)…",
+    "loadingModel": "Loading language model…",
+    "initializing": "Initializing…",
+    "recognizing": "Recognizing text… {{percent}}%",
+    "batch": "Image {{current}} of {{total}}…",
+    "ordering": "Ordering and merging…",
+    "done": "Done",
+    "keepOpen": "Keep this screen open until it's done",
+    "resumed": "Picking up where we left off"
+  },
+  "result": {
+    "title": "Extracted text",
+    "empty": "No text found in this image 🤷",
+    "stats": "{{chars}} characters · {{words}} words · {{confidence}}% confidence",
+    "statsText": "{{chars}} characters · {{words}} words",
+    "tokens": "≈ {{tokens}} tokens",
+    "saved": "≈ {{saved}}% fewer than the images",
+    "showOriginal": "Show original",
+    "showClean": "Show clean",
+    "lean": "Lean mode",
+    "leanHint": "Without company marketing and legal paragraphs",
+    "expandJob": "The job description is cut off. Tap \"more\" on LinkedIn before taking the screenshot.",
+    "expandPost": "The post is cut off. Tap \"more\" on LinkedIn before taking the screenshot."
+  },
+  "prompt": {
+    "label": "Prompt",
+    "none": "No prompt",
+    "job": "Check whether this job is a good fit for me:",
+    "chat": "Help me write a reply to this conversation:",
+    "post": "Help me write a comment on this post:",
+    "edit": "Edit prompts"
+  },
+  "actions": {
+    "copy": "Copy",
+    "copyForClaude": "Copy for Claude",
+    "copied": "Copied!",
+    "share": "Share",
+    "download": "Download TXT",
+    "reset": "Start over",
+    "retry": "Try again",
+    "undo": "Undo",
+    "settings": "Settings",
+    "history": "History",
+    "another": "Try another image",
+    "close": "Close"
+  },
+  "history": {
+    "title": "History",
+    "empty": "Nothing here yet. Your recent results will show up here.",
+    "deleted": "Deleted",
+    "clearAll": "Delete all",
+    "items": "{{count}} recent results",
+    "open": "Open",
+    "delete": "Delete",
+    "back": "Back to the list"
+  },
+  "settings": {
+    "title": "Settings",
+    "enhance": "Enhance image",
+    "autoCrop": "Auto-crop status bar and menus",
+    "cleanNoise": "Remove LinkedIn buttons and noise",
+    "dedupe": "Remove repeated text between screenshots",
+    "lean": "Lean mode for jobs by default",
+    "stripHashtags": "Remove hashtag-only lines",
+    "includeMediaText": "Include text inside post images",
+    "chatTimes": "Keep times in chats",
+    "myName": "My name (for chats)",
+    "separators": "Separators between images",
+    "autoCopy": "Copy automatically when done",
+    "promptDefault": "Add a prompt by default",
+    "language": "Interface language",
+    "debug": "Debug mode",
+    "historyEnabled": "Keep history (last 5)",
+    "deleteAll": "Delete all data",
+    "deleteAllConfirm": "Tap again to delete everything",
+    "copyFormat": "Copy format"
+  },
+  "chat": {
+    "me": "Me",
+    "whoAreYou": "Which one is you?",
+    "other": "Other",
+    "with": "Chat with {{name}}",
+    "gap": "Missing part",
+    "image": "Photo",
+    "voice": "Voice message",
+    "deleted": "Message deleted",
+    "copyMessage": "Copy message"
+  },
+  "error": {
+    "notImage": "That file isn't an image. Try PNG, JPG or WEBP.",
+    "tooLarge": "Image is too large (max 15MB).",
+    "tooMany": "Up to 20 images at a time.",
+    "loadFailed": "Couldn't load the recognition engine. Check your connection and try again.",
+    "copyFailed": "Copy failed. Select the text and copy it manually.",
+    "pasteEmpty": "No image found on the clipboard.",
+    "pasteTextEmpty": "No text found on the clipboard.",
+    "textTooLong": "The text is too long (up to 200,000 characters).",
+    "ocrFailed": "Recognition failed for this image.",
+    "boundary": "Something went wrong. Reload the page, your work is saved."
+  },
+  "toast": {
+    "downloaded": "File downloaded",
+    "savedToHistory": "Saved to history",
+    "allDeleted": "All data deleted"
+  },
+  "debug": {
+    "export": "Export JSON"
+  },
+  "a11y": {
+    "preview": "Selected screenshot"
+  },
+  "view": {
+    "label": "View",
+    "chat": "Chat",
+    "text": "Text",
+    "edited": "You edited the text. The bubbles show the original, and copying includes your edit."
+  },
+  "copyFormat": {
+    "readable": "Readable",
+    "compact": "Compact"
+  },
+  "edited": {
+    "notice": "The text was edited by hand",
+    "update": "Update anyway",
+    "keep": "Keep",
+    "updated": "Text updated",
+    "kept": "Your edit was kept"
+  }
+}
