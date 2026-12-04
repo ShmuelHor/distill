@@ -2,6 +2,19 @@
 
 Turns LinkedIn screenshots into clean text, entirely on the device.
 
+## Why
+
+Sending screenshots to Claude costs a lot of tokens. Distill reads LinkedIn screenshots (posts, job listings and chats) with OCR, strips the repeated UI noise and returns one clean text that is much cheaper to paste into an AI chat. Everything runs in the browser: no backend, no analytics, and the images never leave the device.
+
+## Highlights
+
+- In-browser OCR in Hebrew and English with Tesseract.js (WebAssembly), 99%+ character accuracy on real screenshots (see [OCR model choice](#ocr-model-choice-phase-1))
+- Rebuilds the reading order of mixed Hebrew and English text from word positions ([Bidi](#bidi))
+- Noise filter and de-duplication, with separate output formats for posts, jobs and chats
+- Live token counter that shows how much the clean text saves
+- Installable PWA with a strict Content Security Policy and a local history that can be wiped from Settings
+- React, TypeScript, Vite, MUI and Vitest, built with Claude Code from a written spec ([SPEC.en.md](SPEC.en.md))
+
 ## Run
 
 ```
